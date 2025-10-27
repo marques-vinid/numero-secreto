@@ -1,5 +1,5 @@
 let listaDeNummerosSorteados = [];
-let numeroLimite = 10;
+let numeroLimite = 100; //10
 let numeroSecreto = gerarNumeroAleatorio();
 let tentativas = 1;
 
